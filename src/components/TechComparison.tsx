@@ -38,7 +38,7 @@ export function TechComparison() {
   const [selectedType, setSelectedType] = useState(CAMERA_TYPES[0]);
 
   return (
-    <section id="tech-demo" className="relative py-20 sm:py-24">
+    <section id="tech-demo" className="bg-cyber-grid relative bg-[#060b14] py-20 text-white sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-10 lg:grid-cols-12">
           {/* Left: Interactive Color Night Vision vs Standard IR Slider */}
@@ -55,11 +55,9 @@ export function TechComparison() {
               Hikvision ColorVu, Dahua Full-Color &amp; Tiandy Starlight).
             </p>
 
-            {/* Interactive Comparison Frame */}
             <div className="relative mt-6 h-[290px] w-full select-none overflow-hidden rounded-3xl border border-[#00a3ff]/35 bg-[#04070e] shadow-[0_20px_60px_rgba(0,163,255,0.16)] sm:h-[330px]">
-              {/* Layer A (Base): 4K Full Color Night Vision */}
+              {/* Layer A: 4K Full Color Night Vision */}
               <div className="absolute inset-0 bg-gradient-to-br from-[#07152b] via-[#0e2a4f] to-[#0a1930] p-6">
-                {/* Simulated illuminated building & gate scene in vivid night color */}
                 <div className="flex h-full flex-col justify-between rounded-2xl border border-[#00a3ff]/30 bg-gradient-to-t from-[#081529] via-[#0d2747]/70 to-[#06101f] p-5">
                   <div className="flex items-center justify-between">
                     <span className="inline-flex items-center gap-1.5 rounded-full bg-[#00a3ff]/20 px-3 py-1 font-mono text-[11px] font-semibold text-[#7dd3fc]">
@@ -68,7 +66,6 @@ export function TechComparison() {
                     <span className="font-mono text-[11px] text-emerald-400">● REC • 02:14 AM</span>
                   </div>
 
-                  {/* Stylized vector storefront/compound scene in vivid color */}
                   <div className="relative my-auto flex items-end justify-around gap-4 py-4">
                     <div className="h-24 w-28 rounded-xl border border-amber-400/50 bg-gradient-to-b from-amber-500/30 to-amber-900/40 p-2">
                       <div className="h-3 w-14 rounded bg-amber-300/70" />
@@ -77,7 +74,7 @@ export function TechComparison() {
                     </div>
                     <div className="flex flex-col items-center">
                       <div className="h-12 w-20 rounded-lg border border-sky-400/60 bg-gradient-to-r from-blue-600/60 to-cyan-400/50 shadow-[0_0_24px_rgba(56,189,248,0.45)]" />
-                      <span className="mt-1.5 rounded bg-white/90 px-2 py-0.5 font-mono text-[10px] font-bold text-slate-900">
+                      <span className="mt-1.5 rounded bg-white/95 px-2 py-0.5 font-mono text-[10px] font-bold text-slate-900">
                         TN-49-AX-7075
                       </span>
                     </div>
@@ -93,7 +90,7 @@ export function TechComparison() {
                 </div>
               </div>
 
-              {/* Layer B (Clipped Left): Standard B&W IR */}
+              {/* Layer B: Standard B&W IR */}
               <div
                 className="absolute inset-0 overflow-hidden bg-[#0a0a0c] p-6 grayscale contrast-125"
                 style={{ clipPath: `inset(0 ${100 - sliderPos}% 0 0)` }}
@@ -130,7 +127,6 @@ export function TechComparison() {
                 </div>
               </div>
 
-              {/* Divider Handle */}
               <div
                 className="pointer-events-none absolute inset-y-0 z-20 w-0.5 bg-[#00a3ff] shadow-[0_0_20px_#00a3ff]"
                 style={{ left: `${sliderPos}%` }}
@@ -140,7 +136,6 @@ export function TechComparison() {
                 </div>
               </div>
 
-              {/* Invisible Accessible Range Control */}
               <input
                 type="range"
                 min={8}
@@ -153,9 +148,9 @@ export function TechComparison() {
             </div>
           </div>
 
-          {/* Right: Hardware Architecture & Mobile Live View */}
+          {/* Right: Hardware Guide & Mobile App */}
           <div className="lg:col-span-6">
-            <div className="rounded-3xl border border-white/10 bg-[#080f1f]/90 p-6 sm:p-8">
+            <div className="rounded-3xl border border-white/10 bg-[#0b1324] p-6 sm:p-8">
               <div className="flex items-center justify-between gap-2">
                 <span className="font-mono text-xs font-semibold tracking-widest text-[#00a3ff] uppercase">
                   Hardware Guide &amp; Remote App
@@ -166,7 +161,6 @@ export function TechComparison() {
                 </span>
               </div>
 
-              {/* Camera Type Tabs */}
               <div className="mt-5 grid grid-cols-3 gap-2">
                 {CAMERA_TYPES.map((cam) => (
                   <button
@@ -213,7 +207,6 @@ export function TechComparison() {
                 </ul>
               </div>
 
-              {/* Mobile Live App Highlight */}
               <div className="mt-5 flex items-start gap-3.5 rounded-2xl border border-[#00a3ff]/25 bg-[#00a3ff]/[0.07] p-4">
                 <ShieldAlert className="mt-0.5 h-5 w-5 shrink-0 text-[#00a3ff]" />
                 <div>
@@ -222,8 +215,7 @@ export function TechComparison() {
                   </p>
                   <p className="mt-1 text-xs leading-relaxed text-slate-300">
                     Every installation includes full mobile app setup—view live multi-camera grids,
-                    rewind recorded events, and receive instant motion notifications from anywhere
-                    in the world.
+                    rewind recorded events, and receive instant motion notifications from anywhere.
                   </p>
                 </div>
               </div>

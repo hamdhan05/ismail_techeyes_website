@@ -23,7 +23,7 @@ export default function HomePage() {
   };
 
   return (
-    <div className="relative min-h-screen bg-[#05080f] text-slate-50">
+    <div className="relative min-h-screen bg-[#f8fbff] text-[#070c18]">
       <Navbar onOpenSurvey={() => handleOpenSurvey()} />
 
       <main>

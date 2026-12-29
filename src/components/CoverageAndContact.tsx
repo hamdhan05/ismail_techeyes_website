@@ -33,32 +33,31 @@ export function CoverageAndContact() {
 
   return (
     <>
-      {/* Coverage & Direct Hub */}
-      <section id="contact" className="relative py-20 sm:py-24">
+      {/* Light White Contrast Contact & Coverage Hub */}
+      <section id="contact" className="relative bg-white py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-8 lg:grid-cols-12">
-            {/* Left: Coverage Radar + Google Map */}
-            <div className="flex flex-col justify-between rounded-3xl border border-[#00a3ff]/30 bg-gradient-to-br from-[#0a1428]/95 to-[#050912]/95 p-6 sm:p-8 lg:col-span-7">
+            {/* Left: Coverage Area + Map */}
+            <div className="flex flex-col justify-between rounded-3xl border border-slate-200 bg-[#f4f8ff] p-6 sm:p-8 lg:col-span-7">
               <div>
-                <div className="inline-flex items-center gap-2 rounded-full border border-[#00a3ff]/30 bg-[#00a3ff]/10 px-3 py-1 font-mono text-xs text-[#7dd3fc]">
+                <div className="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-white px-3 py-1 font-mono text-xs font-semibold text-[#0077ff]">
                   <MapPin className="h-3.5 w-3.5" />
                   SERVING THANJAVUR &amp; SURROUNDINGS
                 </div>
-                <h2 className="mt-3 font-sans text-3xl font-bold text-white">
+                <h2 className="mt-3 font-sans text-3xl font-extrabold text-[#070c18]">
                   Local Technicians. Fast Dispatch.
                 </h2>
-                <p className="mt-2 text-sm text-slate-300">
-                  Headquartered in <strong className="text-white">Thiruvaiyaru</strong>, our
+                <p className="mt-2 text-sm text-slate-600">
+                  Headquartered in <strong className="text-[#070c18]">Thiruvaiyaru</strong>, our
                   installation and emergency support teams cover all surrounding towns across
                   Thanjavur district.
                 </p>
 
-                {/* Coverage Town Pills */}
                 <div className="mt-5 flex flex-wrap gap-2">
                   {COMPANY.coverageAreas.map((area) => (
                     <span
                       key={area}
-                      className="rounded-full border border-white/10 bg-white/[0.04] px-3 py-1.5 text-xs font-medium text-slate-200"
+                      className="rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 shadow-xs"
                     >
                       {area}
                     </span>
@@ -66,24 +65,23 @@ export function CoverageAndContact() {
                 </div>
               </div>
 
-              {/* Stylized Map Embed */}
-              <div className="relative mt-6 overflow-hidden rounded-2xl border border-white/10 bg-[#04070e]">
+              <div className="relative mt-6 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
                 <iframe
                   title="TECH EYES Security Solutions Location — Thiruvaiyaru, Thanjavur"
                   src="https://www.google.com/maps?q=Thiruvaiyaru,+Thanjavur,+Tamil+Nadu+613201&output=embed"
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  className="h-64 w-full border-0 opacity-85 grayscale-[30%] invert-[92%] hue-rotate-180 contrast-[1.05]"
+                  className="h-64 w-full border-0"
                 />
-                <div className="flex flex-wrap items-center justify-between gap-2 border-t border-white/10 bg-[#070d1b]/95 px-4 py-3 text-xs">
-                  <span className="text-slate-300">{COMPANY.address.short}</span>
+                <div className="flex flex-wrap items-center justify-between gap-2 border-t border-slate-200 bg-white px-4 py-3 text-xs">
+                  <span className="font-medium text-slate-700">{COMPANY.address.short}</span>
                   <a
                     href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
                       COMPANY.address.mapQuery
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-semibold text-[#00a3ff] hover:underline"
+                    className="font-semibold text-[#0077ff] hover:underline"
                   >
                     Open in Google Maps →
                   </a>
@@ -91,12 +89,10 @@ export function CoverageAndContact() {
               </div>
             </div>
 
-            {/* Right: Direct Business Details + Quick WhatsApp Message */}
-            <div className="flex flex-col justify-between rounded-3xl border border-white/10 bg-[#080f1f]/90 p-6 sm:p-8 lg:col-span-5">
+            {/* Right: Obsidian Business Card & Quick WhatsApp Form */}
+            <div className="flex flex-col justify-between rounded-3xl border border-slate-800 bg-[#070c18] p-6 text-white shadow-[0_24px_65px_rgba(7,12,24,0.22)] sm:p-8 lg:col-span-5">
               <div>
-                <h3 className="font-sans text-2xl font-bold text-white">
-                  {COMPANY.fullName}
-                </h3>
+                <h3 className="font-sans text-2xl font-bold text-white">{COMPANY.fullName}</h3>
                 <p className="mt-1 font-mono text-xs text-[#60c5ff]">{COMPANY.tagline}</p>
 
                 <div className="mt-6 space-y-4">
@@ -149,10 +145,9 @@ export function CoverageAndContact() {
                 </div>
               </div>
 
-              {/* Instant WhatsApp Form */}
               <form
                 onSubmit={handleQuickSubmit}
-                className="mt-7 space-y-3 rounded-2xl border border-white/10 bg-black/35 p-4"
+                className="mt-7 space-y-3 rounded-2xl border border-white/10 bg-black/40 p-4"
               >
                 <p className="font-mono text-xs font-semibold text-[#7dd3fc] uppercase">
                   Quick Callback / WhatsApp Message
@@ -164,7 +159,7 @@ export function CoverageAndContact() {
                     value={quickName}
                     onChange={(e) => setQuickName(e.target.value)}
                     placeholder="Your Name"
-                    className="w-full rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-xs text-white placeholder:text-slate-500 focus:border-[#00a3ff] focus:outline-none"
+                    className="w-full rounded-xl border border-white/15 bg-white/5 px-3 py-2 text-xs text-white placeholder:text-slate-500 focus:border-[#00a3ff] focus:outline-none"
                   />
                   <input
                     required
@@ -172,7 +167,7 @@ export function CoverageAndContact() {
                     value={quickPhone}
                     onChange={(e) => setQuickPhone(e.target.value)}
                     placeholder="Phone Number"
-                    className="w-full rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-xs text-white placeholder:text-slate-500 focus:border-[#00a3ff] focus:outline-none"
+                    className="w-full rounded-xl border border-white/15 bg-white/5 px-3 py-2 text-xs text-white placeholder:text-slate-500 focus:border-[#00a3ff] focus:outline-none"
                   />
                 </div>
                 <input
@@ -180,7 +175,7 @@ export function CoverageAndContact() {
                   value={quickMsg}
                   onChange={(e) => setQuickMsg(e.target.value)}
                   placeholder="Requirement (e.g. 4 CCTV cameras for home in Thiruvaiyaru)"
-                  className="w-full rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-xs text-white placeholder:text-slate-500 focus:border-[#00a3ff] focus:outline-none"
+                  className="w-full rounded-xl border border-white/15 bg-white/5 px-3 py-2 text-xs text-white placeholder:text-slate-500 focus:border-[#00a3ff] focus:outline-none"
                 />
                 <button
                   type="submit"
@@ -196,10 +191,10 @@ export function CoverageAndContact() {
           {/* FAQ Accordion */}
           <div className="mx-auto mt-20 max-w-4xl">
             <div className="text-center">
-              <p className="font-mono text-xs font-semibold tracking-[0.22em] text-[#00a3ff] uppercase">
+              <p className="font-mono text-xs font-semibold tracking-[0.22em] text-[#0077ff] uppercase">
                 Common Questions
               </p>
-              <h2 className="mt-2 font-sans text-2xl font-bold text-white sm:text-3xl">
+              <h2 className="mt-2 font-sans text-2xl font-extrabold text-[#070c18] sm:text-3xl">
                 Frequently Asked Questions
               </h2>
             </div>
@@ -210,22 +205,22 @@ export function CoverageAndContact() {
                 return (
                   <div
                     key={faq.q}
-                    className="overflow-hidden rounded-2xl border border-white/10 bg-[#080f1f]/80"
+                    className="overflow-hidden rounded-2xl border border-slate-200 bg-[#f8fbff]"
                   >
                     <button
                       type="button"
                       onClick={() => setOpenFaq(isOpen ? null : i)}
-                      className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-semibold text-white hover:text-[#60c5ff]"
+                      className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left text-sm font-bold text-[#070c18] hover:text-[#0077ff]"
                     >
                       <span>{faq.q}</span>
                       <ChevronDown
-                        className={`h-4 w-4 shrink-0 text-[#00a3ff] transition-transform ${
+                        className={`h-4 w-4 shrink-0 text-[#0077ff] transition-transform ${
                           isOpen ? "rotate-180" : ""
                         }`}
                       />
                     </button>
                     {isOpen && (
-                      <div className="border-t border-white/10 px-5 py-4 text-xs leading-relaxed text-slate-300 sm:text-sm">
+                      <div className="border-t border-slate-200 bg-white px-5 py-4 text-xs leading-relaxed text-slate-600 sm:text-sm">
                         {faq.a}
                       </div>
                     )}
@@ -237,12 +232,12 @@ export function CoverageAndContact() {
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="border-t border-white/10 bg-[#03060c] py-12">
+      {/* Dark Obsidian Footer */}
+      <footer className="border-t border-slate-800 bg-[#05080f] py-12 text-slate-300">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-8 md:grid-cols-3">
             <div>
-              <TechEyesLogo showSubtext />
+              <TechEyesLogo variant="dark" showSubtext />
               <p className="mt-3 text-xs leading-relaxed text-slate-400">
                 {COMPANY.tagline} Trusted CCTV surveillance, video door phones, access control,
                 alarms, and enterprise networking across Thanjavur district.

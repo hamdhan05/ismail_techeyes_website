@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "TECH EYES – Security Solutions | Our Security Eyes Always Watching.",
     description:
-      "3D Interactive Security & Surveillance Showcase. CCTV Installation, Video Door Phone, Access Control, Alarms & Networking across Thanjavur & surrounding areas. Call 99443 70705.",
+      "CCTV Installation, Video Door Phone, Access Control, Alarms & Networking across Thanjavur & surrounding areas. Call or WhatsApp 99443 70705.",
     type: "website",
     locale: "en_IN",
   },
@@ -86,9 +86,9 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable} dark h-full antialiased`}
+      className={`${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full bg-[#05080f] text-slate-50 selection:bg-[#00a3ff]/30 selection:text-white">
+      <body className="min-h-full bg-[#f8fbff] text-[#070c18] selection:bg-[#0077ff]/20 selection:text-[#070c18]">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}

@@ -14,7 +14,7 @@ const PROCESS_STEPS = [
   {
     step: "02",
     title: "Zero Blind-Spot Design",
-    desc: "We recommend the ideal mix of Dome, Bullet, PTZ, Video Door Phone, or Access Control tailored to your budget.",
+    desc: "We recommend the ideal mix of Dome, Bullet, PTZ, Video Door Phone, or Access Control tailored to your property.",
     icon: ClipboardCheck,
   },
   {
@@ -33,9 +33,8 @@ const PROCESS_STEPS = [
 
 export function AmcAndProcess() {
   return (
-    <section id="amc" className="relative py-20 sm:py-24">
+    <section id="amc" className="bg-cyber-grid relative bg-[#060b14] py-20 text-white sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        {/* 4-Step Installation Process */}
         <div className="mx-auto max-w-2xl text-center">
           <p className="font-mono text-xs font-semibold tracking-[0.22em] text-[#00a3ff] uppercase">
             Professional Execution
@@ -51,7 +50,7 @@ export function AmcAndProcess() {
             return (
               <div
                 key={item.step}
-                className="relative rounded-3xl border border-white/10 bg-[#080f1f]/80 p-6 transition hover:border-[#00a3ff]/45"
+                className="relative rounded-3xl border border-white/10 bg-[#0b1324] p-6 transition hover:border-[#00a3ff]/50"
               >
                 <div className="flex items-center justify-between">
                   <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#00a3ff]/15 text-[#00a3ff]">
@@ -88,8 +87,8 @@ export function AmcAndProcess() {
                 key={plan.name}
                 className={`flex flex-col justify-between rounded-3xl border p-7 sm:p-8 ${
                   plan.highlighted
-                    ? "border-[#00a3ff]/60 bg-gradient-to-b from-[#0d1d3a]/90 to-[#070d1b]/95 shadow-[0_0_50px_rgba(0,163,255,0.18)]"
-                    : "border-white/10 bg-[#080f1f]/90"
+                    ? "border-[#00a3ff]/60 bg-gradient-to-b from-[#0d1d3a] to-[#081020] shadow-[0_0_50px_rgba(0,163,255,0.18)]"
+                    : "border-white/10 bg-[#0b1324]"
                 }`}
               >
                 <div>
@@ -119,7 +118,7 @@ export function AmcAndProcess() {
                   <p className="text-xs text-slate-400">{plan.note}</p>
                   <a
                     href={buildWhatsAppUrl(
-                      `Hello TECH EYES, I would like AMC pricing for "${plan.name}".`
+                      `Hello TECH EYES, I would like AMC details for "${plan.name}".`
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -130,7 +129,7 @@ export function AmcAndProcess() {
                     }`}
                   >
                     <MessageCircle className="h-4 w-4" />
-                    Request AMC Quote on WhatsApp
+                    Enquire AMC on WhatsApp
                   </a>
                 </div>
               </div>
